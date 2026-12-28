@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://joranemla.github.io/automated-pentest/sitemap.xml
