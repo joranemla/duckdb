@@ -1,37 +1,49 @@
-<p align="center"><a href="https://joranemla.github.io/duckdb/"><img src="https://github.com/joranemla/duckdb/raw/main/docs/assets/banner.svg" alt="DuckDB" width="100%"></a></p>
+<p align="center">
+  <a href="https://joranemla.github.io/automated-pentest/"><img src="docs/assets/banner.svg" alt="自动化渗透" width="100%"></a>
+</p>
 
-<p align="center"><a href="https://joranemla.github.io/duckdb/"><b>⬆ Essential Tutorial Docs</b></a></p>
+<p align="center"><a href="https://joranemla.github.io/automated-pentest/"><b>⬆ Essential Tutorial Docs</b></a></p>
 
 <div align="center">
 
-# DuckDB
+# 自动化渗透
 
-**High-performance in-process analytical database**
+**Automated pentest workflow: recon → probe → verify → report**
 
-[![keyword](https://img.shields.io/badge/keyword-duckdb-7c3aed?style=flat-square)](https://github.com/joranemla/duckdb)
+🔥 **自动化渗透** — self-tested · always-latest releases + free beta
+
+[![Version](https://img.shields.io/badge/version-v1.0.0-2f81f7?style=flat-square)](https://github.com/joranemla/automated-pentest/releases)
+[![License](https://img.shields.io/badge/license-MIT-f59e0b?style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-automated-pentest-7c3aed?style=flat-square)](https://github.com/joranemla/automated-pentest)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
 
 </div>
 
 ---
 
-## What it is
+## 它是什么
 
+Automated pentest workflow: recon → probe → verify → report — 自动化渗透 工具。Recon, probe, verification, report stages；Every finding is verified before it lands；Target profiles for web and APIs。
 
-Running directly within host application memory rather than an external server daemon, columnar OLAP workloads achieve rapid execution through duckdb. Vectorized query processing crunches complex SQL aggregations across large tabular datasets, zero-copy readers scan Parquet, CSV, and Arrow files straight from local or cloud storage, and lightweight bindings integrate into Python, R, and Rust runtimes.
+- Recon, probe, verification, report stages
+- Every finding is verified before it lands
+- Target profiles for web and APIs
+- JSON + Markdown output
 
-## Quick start
+## 快速开始
 
 ```bash
-git clone https://github.com/joranemla/duckdb
-cd duckdb
-python -m duckdb --help
+git clone https://github.com/joranemla/automated-pentest
+cd automated-pentest
+python -m automated_pentest --target example.com
 ```
 
-## FAQ
+## 常见问题
 
-**What is duckdb?** — High-performance in-process analytical database
-**Is it self-hosted?** — Yes — it runs on your machine.
+**自动化渗透 是什么？** — Automated pentest workflow: recon → probe → verify → report
+**本地运行吗？** — 是，全部本地。
+**有免费内测吗？** — 有，在 Telegram 群。
 
-## License
+## 许可
 
 MIT
