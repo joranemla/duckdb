@@ -1,0 +1,29 @@
+# automated-pentest all-in-one environment (issue #129)
+# Build/run from repository root:
+#   docker compose -f docker/docker-compose.yml build
+#   docker compose -f docker/docker-compose.yml run --rm automated-pentest
+
+services:
+  automated-pentest:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      args:
+        BOOTSTRAP: "false"
+    image: automated-pentest:local
+    working_dir: /opt/automated-pentest
+    stdin_open: true
+    tty: true
+    environment:
+      REVERSE_SKILL_ROOT: /opt/automated-pentest
+      LANG: C.UTF-8
+    volumes:
+      # Live package source (client-neutral routing core + skills + kali adapters)
+      - ..:/opt/automated-pentest
+      # Case artifacts persist on the host
+      - automated-pentest-work:/home/analyst/work
+    # Intentionally not privileged and not mounting the host container-runtime socket
+    command: ["bash"]
+
+volumes:
+  automated-pentest-work:

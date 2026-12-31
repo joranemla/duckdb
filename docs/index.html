@@ -1,23 +1,25 @@
 <!doctype html><html lang="zh"><head><meta charset="utf-8">
-<title>自动化渗透 — Automated pentest workflow: recon → probe → verify → report</title>
-<meta name="description" content="自动化渗透：Automated pentest workflow: recon → probe → verify → report。Recon, probe, verification, report stages；Every finding is verified before it lands。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自动化渗透 — 技能路由包：侦察 → 探测 → 验证 → 报告（automated-pentest）</title>
+<meta name="description" content="自动化渗透（automated-pentest）：给 AI Agent 用的渗透测试技能路由包——60+ 主题技能 + CTF 沙箱编排 + burp MCP + Kali 工具链，按任务自动路由到对应技能。">
 <link rel="canonical" href="https://joranemla.github.io/automated-pentest/">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="自动化渗透 — Automated pentest workflow: recon → probe → verify → report">
-<meta property="og:description" content="自动化渗透：Automated pentest workflow: recon → probe → verify → report">
+<meta property="og:title" content="自动化渗透 — automated-pentest">
+<meta property="og:description" content="自动化渗透：渗透测试技能路由包">
 <meta property="og:url" content="https://joranemla.github.io/automated-pentest/">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"automated-pentest","description":"Automated pentest workflow: recon → probe → verify → report","applicationCategory":"DeveloperApplication","keywords":"自动化渗透","url":"https://joranemla.github.io/automated-pentest/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"automated-pentest","description":"Automated pentest skills router for AI agents","applicationCategory":"DeveloperApplication","keywords":"自动化渗透, automated pentest","url":"https://joranemla.github.io/automated-pentest/"}</script>
 <style>body{margin:0;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;background:#0d1117;color:#e6edf3}header{padding:14px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #30363d}.pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#1f6feb;color:#fff;font-size:12px;text-decoration:none;margin-left:6px}main{max-width:920px;margin:0 auto;padding:36px 20px}h1{font-size:34px;margin:0 0 8px}h2{margin-top:34px;border-bottom:1px solid #30363d;padding-bottom:6px}code,pre{background:#161b22;border-radius:6px}pre{padding:14px;overflow:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:14px}footer{border-top:1px solid #30363d;padding:20px;text-align:center;color:#8b949e;font-size:12px}a{color:#58a6ff}</style></head><body>
 <header><b>automated-pentest</b><span><a class="pill" href="https://t.me/DHSpojia">Group DHSpojia</a><a class="pill" href="https://t.me/YYshentou">Channel YYshentou</a><a href="https://t.me/yyexe" aria-label="Telegram @yyexe">✈</a> <a href="#" title="Discord: yyexee (click to copy)" onclick="navigator.clipboard.writeText('yyexee');return false">🎮</a></span></header>
 <main>
-<h1>自动化渗透</h1><p><b>Automated pentest workflow: recon → probe → verify → report</b></p>
-<p>🔥 自动化渗透 — self-tested · always-latest releases + free beta channel</p>
+<h1>自动化渗透 · automated-pentest</h1>
+<p><b>自动化渗透技能路由包 — 60+ 主题技能 + CTF 沙箱编排 + burp MCP + Kali 工具链</b></p>
 <h2>What it does</h2>
-<div class="cards"><div class="card">Recon, probe, verification, report stages</div><div class="card">Every finding is verified before it lands</div><div class="card">Target profiles for web and APIs</div><div class="card">JSON + Markdown output</div></div>
+<div class="cards"><div class="card">60+ 主题技能（api-security / attack-chain / code-audit / cloud-k8s / firmware / edr-bypass / windows-ad…）</div><div class="card">CTF 沙箱编排器：136 个按题型分派的编排技能</div><div class="card">burp-mcp-full + Kali 工具链 + docker 环境</div><div class="card">路由规则 + 示例 + 文档</div></div>
 <h2>Quick start</h2><pre><code>git clone https://github.com/joranemla/automated-pentest
 cd automated-pentest
-python -m automated_pentest --target example.com</code></pre>
-<h2>FAQ</h2><details><summary>自动化渗透 是什么？</summary><p>Automated pentest workflow: recon → probe → verify → report</p></details><details><summary>本地运行吗？</summary><p>是，全部本地运行。</p></details><details><summary>有免费内测吗？</summary><p>有，在 Telegram 群。</p></details>
+ls skills/
+# 把 skills/ 加入 Claude Code / Codex 的 skill 目录后直接提需求</code></pre>
+<h2>FAQ</h2><details open><summary>自动化渗透 是什么？</summary><p>给 AI Agent 用的渗透测试技能路由包，每个主题一个 SKILL.md。</p></details><details open><summary>覆盖哪些方向？</summary><p>Web/API/云/K8s/固件/逆向/取证/AD/移动端等 60+ 主题 + CTF 沙箱编排。</p></details>
 <h2 id="community">Community</h2><p><a href="https://t.me/DHSpojia">Group DHSpojia</a> · <a href="https://t.me/YYshentou">Channel YYshentou</a> · <a href="https://t.me/yyexe">Telegram @yyexe</a> · Discord: yyexee</p>
-</main><footer>Educational use only.</footer></body></html>
+</main><footer>MIT · Adapted from a public MIT project, see NOTICE.</footer></body></html>
